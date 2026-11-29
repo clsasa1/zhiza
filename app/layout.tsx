@@ -42,7 +42,6 @@ export const metadata: Metadata = {
     icon: [
       { url: `${basePath}/favicon.ico`, sizes: '48x48' },
       { url: `${basePath}/favicon.svg`, type: 'image/svg+xml' },
-      { url: `${basePath}/icon.svg`, type: 'image/svg+xml' },
       { url: `${basePath}/favicon-32.png`, sizes: '32x32', type: 'image/png' },
     ],
     apple: `${basePath}/apple-touch-icon.png`,
