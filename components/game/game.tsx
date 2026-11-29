@@ -151,7 +151,7 @@ function StartScreen({
       className="mx-auto flex w-full max-w-lg flex-col items-center border border-border bg-card px-8 py-12 text-center"
       onPointerDownCapture={onAudioStart}
     >
-      <span className="font-mono text-[11px] uppercase tracking-[0.4em] text-primary">
+      <span className="font-mono text-[12px] uppercase tracking-[0.4em] text-primary">
         Текстовый симулятор жизни
       </span>
       <h1 className="mt-3 font-sans text-6xl font-bold uppercase leading-none tracking-tight text-foreground">
