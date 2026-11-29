@@ -14,8 +14,8 @@ const jetbrainsMono = JetBrains_Mono({
 
 const SITE_ORIGIN = 'https://clsasa.ru'
 const SITE_URL = `${SITE_ORIGIN}/zhiza/`
-const TITLE = 'ЖИЗА — симулятор жизни'
-const DESCRIPTION = 'Текстовый симулятор жизни в РФ. Один ход — один год. Каждый выбор оставляет эхо.'
+const TITLE = 'ЖИЗА: симулятор жизни'
+const DESCRIPTION = 'Текстовый симулятор жизни в РФ. Один ход, один год. Каждый выбор оставляет эхо.'
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_ORIGIN),
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     url: SITE_URL,
     title: TITLE,
     description: DESCRIPTION,
-    images: [{ url: `${SITE_URL}og.png`, width: 1200, height: 630, alt: 'ЖИЗА — текстовый симулятор жизни' }],
+    images: [{ url: `${SITE_URL}og.png`, width: 1200, height: 630, alt: 'ЖИЗА: текстовый симулятор жизни' }],
   },
   twitter: {
     card: 'summary_large_image',
@@ -40,21 +40,14 @@ export const metadata: Metadata = {
   generator: 'v0.app',
   icons: {
     icon: [
-      {
-        url: `${basePath}/icon-light-32x32.png`,
-        media: '(prefers-color-scheme: light)',
-      },
-      {
-        url: `${basePath}/icon-dark-32x32.png`,
-        media: '(prefers-color-scheme: dark)',
-      },
-      {
-        url: `${basePath}/icon.svg`,
-        type: 'image/svg+xml',
-      },
+      { url: `${basePath}/favicon.ico`, sizes: '48x48' },
+      { url: `${basePath}/favicon.svg`, type: 'image/svg+xml' },
+      { url: `${basePath}/icon.svg`, type: 'image/svg+xml' },
+      { url: `${basePath}/favicon-32.png`, sizes: '32x32', type: 'image/png' },
     ],
-    apple: `${basePath}/apple-icon.png`,
+    apple: `${basePath}/apple-touch-icon.png`,
   },
+  manifest: `${basePath}/site.webmanifest`,
 }
 
 export const viewport: Viewport = {

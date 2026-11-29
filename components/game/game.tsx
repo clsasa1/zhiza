@@ -158,7 +158,7 @@ function StartScreen({
         ЖИЗА
       </h1>
       <p className="mt-4 max-w-sm text-pretty font-mono text-sm leading-relaxed text-muted-foreground">
-        Один ход — один год. Место рождения не выбирают. Каждый выбор оставляет эхо,
+        Один ход, один год. Место рождения не выбирают. Каждый выбор оставляет эхо,
         которое догонит тебя годы спустя.
       </p>
       <div className="mt-8 w-full border border-primary/50 bg-primary/5 px-5 py-6 text-left">
@@ -171,7 +171,7 @@ function StartScreen({
         onClick={() => fate && onStart(fate.birthEra, fate.cityType, fate.year, fate.familyBackground)}
         disabled={!fate}
         size="lg"
-        className="mt-8 w-full font-mono uppercase tracking-[0.2em]"
+        className="mt-8 h-11 min-h-11 w-full font-mono uppercase tracking-[0.2em]"
       >
         РОДИТЬСЯ В ЭТОТ МИР
       </Button>
