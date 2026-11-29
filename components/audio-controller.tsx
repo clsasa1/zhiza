@@ -64,7 +64,7 @@ export function AudioController({ state, startAudio }: { state: LifeState | null
             audioManager.setVolume(nextVolume)
             setVolume(nextVolume)
           }}
-          className="h-1 w-[72px] cursor-pointer appearance-none rounded bg-zinc-800 accent-zinc-400"
+          className="h-6 w-[72px] cursor-pointer appearance-none bg-transparent accent-zinc-400 [&::-webkit-slider-runnable-track]:h-1 [&::-webkit-slider-runnable-track]:rounded [&::-webkit-slider-runnable-track]:bg-zinc-800 [&::-moz-range-track]:h-1 [&::-moz-range-track]:rounded [&::-moz-range-track]:bg-zinc-800"
         />
       </div>
     </div>
