@@ -96,10 +96,11 @@ const TAG_LABELS: Record<string, string> = {
 }
 
 export const CATEGORY_COLORS: Record<TagCategory, string> = {
-  trait: 'border-chart-3/40 text-chart-3',
+  // chart-3..5 are dark greys in the dark theme (1.7–2.3:1 as text): light text, the category stays in the border.
+  trait: 'border-chart-2/60 text-zinc-300',
   status: 'border-primary/50 text-primary',
-  asset: 'border-chart-4/40 text-chart-4',
-  rel: 'border-chart-5/40 text-chart-5',
+  asset: 'border-chart-3/80 text-zinc-300',
+  rel: 'border-chart-4/80 text-zinc-400',
 }
 
 export function tagLabel(tag: Tag): string {

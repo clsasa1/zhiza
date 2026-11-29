@@ -52,7 +52,7 @@ export function Timeline({
                 key={i}
                 className={`border-l-2 pl-3 ${KIND_ACCENT[kind]}`}
               >
-                <span className="font-mono text-[10px] tabular-nums text-muted-foreground">
+                <span className="font-mono text-xs tabular-nums text-muted-foreground">
                   {entry.year ?? birthYear + entry.age} | {String(entry.age).padStart(2, '0')} лет
                   {entry.season ? ` · ${entry.season}` : ''}
                 </span>
