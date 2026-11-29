@@ -27,7 +27,7 @@ export function EventCard({
   return (
     <div className={`flex flex-col border bg-card ${crisis ? 'border-red-900/50' : 'border-border'}`}>
       <div className="border-b border-primary/60 bg-primary/10 px-5 py-3">
-        <span className={`font-mono text-[10px] uppercase tracking-wider ${crisis ? 'text-red-400' : 'text-primary'}`}>
+        <span className={`font-mono text-xs uppercase tracking-wider ${crisis ? 'text-red-400' : 'text-primary'}`}>
           {crisisLabel}
         </span>
         <h2 className="font-sans text-xl font-bold uppercase tracking-tight text-foreground">

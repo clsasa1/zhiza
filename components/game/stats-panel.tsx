@@ -23,7 +23,7 @@ export function StatsPanel({ state }: { state: LifeState }) {
           </span>
         </div>
         <div className="border-b border-border px-4 py-2">
-          <span className="border border-primary/40 px-2 py-1 font-mono text-[10px] uppercase tracking-widest text-primary">
+          <span className="border border-primary/40 px-2 py-1 font-mono text-xs uppercase tracking-wider text-primary">
             [{state.currentYear}] {era.name}
           </span>
         </div>
@@ -53,7 +53,7 @@ export function StatsPanel({ state }: { state: LifeState }) {
             </span>
             <span
               className={`font-mono text-sm font-semibold tabular-nums ${
-                metrics.money < 0 ? 'text-destructive' : 'text-chart-4'
+                metrics.money < 0 ? 'text-destructive' : 'text-foreground'
               }`}
             >
               {formatMoney(metrics.money)}
@@ -67,7 +67,7 @@ export function StatsPanel({ state }: { state: LifeState }) {
           {state.tags.map((tag) => (
             <span
               key={tag}
-              className={`border px-1.5 py-0.5 font-mono text-[10px] uppercase tracking-wide ${
+              className={`border px-1.5 py-0.5 font-mono text-xs uppercase tracking-wide ${
                 CATEGORY_COLORS[tagCategory(tag)]
               }`}
             >

@@ -162,7 +162,7 @@ function StartScreen({
         которое догонит тебя годы спустя.
       </p>
       <div className="mt-8 w-full border border-primary/50 bg-primary/5 px-5 py-6 text-left">
-        <span className="font-mono text-[10px] uppercase tracking-widest text-primary">Точка отсчёта</span>
+        <span className="font-mono text-xs uppercase tracking-wider text-primary">Точка отсчёта</span>
         <h2 className="mt-2 font-sans text-2xl font-bold uppercase text-foreground">{fate ? `${fate.year} год, ${cityLabels[fate.cityType]}` : '\u00a0'}</h2>
         <p className="mt-3 font-mono text-sm leading-relaxed text-muted-foreground">{fate?.punch ?? '\u00a0'}</p>
         <p className="mt-4 font-mono text-xs uppercase tracking-widest text-muted-foreground">Семья: {fate ? familyLabels[fate.familyBackground] : ''}</p>
@@ -175,7 +175,7 @@ function StartScreen({
       >
         РОДИТЬСЯ В ЭТОТ МИР
       </Button>
-      <span className="mt-4 font-mono text-[10px] text-muted-foreground">Все жизни начинаются в одной точке. Дальше всё зависит от твоих решений.</span>
+      <span className="mt-4 font-mono text-xs text-muted-foreground">Все жизни начинаются в одной точке. Дальше всё зависит от твоих решений.</span>
     </div>
   )
 }

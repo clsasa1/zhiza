@@ -12,9 +12,31 @@ const jetbrainsMono = JetBrains_Mono({
   variable: '--font-jetbrains',
 })
 
+const SITE_ORIGIN = 'https://clsasa.ru'
+const SITE_URL = `${SITE_ORIGIN}/zhiza/`
+const TITLE = 'ЖИЗА — симулятор жизни'
+const DESCRIPTION = 'Текстовый симулятор жизни в РФ. Один ход — один год. Каждый выбор оставляет эхо.'
+
 export const metadata: Metadata = {
-  title: 'ЖИЗА — симулятор жизни',
-  description: 'Текстовый симулятор жизни в РФ. Один ход — один год. Каждый выбор оставляет эхо.',
+  metadataBase: new URL(SITE_ORIGIN),
+  title: TITLE,
+  description: DESCRIPTION,
+  alternates: { canonical: SITE_URL },
+  openGraph: {
+    type: 'website',
+    locale: 'ru_RU',
+    siteName: 'ЖИЗА',
+    url: SITE_URL,
+    title: TITLE,
+    description: DESCRIPTION,
+    images: [{ url: `${SITE_URL}og.png`, width: 1200, height: 630, alt: 'ЖИЗА — текстовый симулятор жизни' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: TITLE,
+    description: DESCRIPTION,
+    images: [`${SITE_URL}og.png`],
+  },
   generator: 'v0.app',
   icons: {
     icon: [

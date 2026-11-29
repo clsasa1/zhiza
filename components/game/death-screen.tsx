@@ -28,13 +28,13 @@ export function DeathScreen({
 
       <div className="grid grid-cols-2 gap-px border-b border-border bg-border">
         <div className="bg-card px-4 py-3">
-          <span className="block font-mono text-[10px] uppercase tracking-wider text-muted-foreground">
+          <span className="block font-mono text-xs uppercase tracking-wider text-muted-foreground">
             Город
           </span>
           <span className="font-mono text-sm text-foreground">{cityLabel(state.cityType)}</span>
         </div>
         <div className="bg-card px-4 py-3">
-          <span className="block font-mono text-[10px] uppercase tracking-wider text-muted-foreground">
+          <span className="block font-mono text-xs uppercase tracking-wider text-muted-foreground">
             Остаток
           </span>
           <span className="font-mono text-sm tabular-nums text-foreground">
@@ -48,14 +48,14 @@ export function DeathScreen({
       </p>
 
       <div className="border-b border-border px-6 py-5">
-        <span className="mb-3 block font-mono text-[10px] uppercase tracking-widest text-muted-foreground">
+        <span className="mb-3 block font-mono text-xs uppercase tracking-wider text-muted-foreground">
           Перед тем как всё погасло, вспомнилось...
         </span>
         {memories.length > 0 ? (
           <ol className="flex flex-col gap-3">
             {memories.map((memory) => (
               <li key={memory.id} className="flex gap-3">
-                <span className="font-mono text-[10px] tabular-nums text-primary">
+                <span className="font-mono text-xs tabular-nums text-primary">
                   {String(memory.age).padStart(2, '0')}
                 </span>
                 <span className="font-mono text-xs leading-relaxed text-foreground/80">
